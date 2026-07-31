@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Get a Quote — C-Air Global Inc.</title>
+  <meta name="description" content="Request a shipping quote from C-Air Global Inc. — addresses, shipment details, and customs information in one place." />
+  <script>
+    try {
+      var t = localStorage.getItem('cairglobal-theme');
+      document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+  <script src="js/quote.js" defer></script>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="assets/images/logo-nav.png" alt="C-Air Global" />
+      </a>
+
+      <nav class="nav header__nav">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="index.html#about" class="nav__link">About Us</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <a href="quote.html" class="nav__cta">Get a Quote</a>
+      </nav>
+
+      <div class="header__mobile-actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <button class="icon-btn" data-menu-toggle aria-label="Menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="quote.html" class="mobile-menu__cta">Get a Quote</a>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="page-hero">
+    <div class="page-hero__inner">
+      <p class="eyebrow">Speed | Reliability | Creativity | Results</p>
+      <h1>Get a <span class="accent">Quote</span></h1>
+      <p>Fill out the form below and our team will get in touch with you.</p>
+    </div>
+  </section>
+
+  <!-- ============ ASSISTANT DE DEVIS ============ -->
+  <section class="section" style="padding-top:60px">
+    <div class="container" style="padding:0">
+
+      <!-- Étapes -->
+      <div class="quote-steps">
+        <div class="quote-step is-active" data-quote-step="1">
+          <div class="quote-step__circle"><i class="fas fa-map-marker-alt"></i></div>
+          <span class="quote-step__label">Addresses</span>
+        </div>
+        <div class="quote-step" data-quote-step="2">
+          <div class="quote-step__circle"><i class="fas fa-box"></i></div>
+          <span class="quote-step__label">Shipment</span>
+        </div>
+        <div class="quote-step" data-quote-step="3">
+          <div class="quote-step__circle"><i class="fas fa-file-invoice"></i></div>
+          <span class="quote-step__label">Customs</span>
+        </div>
+        <div class="quote-step" data-quote-step="4">
+          <div class="quote-step__circle"><i class="fas fa-check"></i></div>
+          <span class="quote-step__label">Review</span>
+        </div>
+      </div>
+
+      <div class="quote-panel reveal">
+        <form id="quoteForm" novalidate>
+
+          <!-- ÉTAPE 1 : Adresses -->
+          <div class="quote-step-content is-active" data-content-step="1">
+            <h2>Shipping Information</h2>
+
+            <div class="quote-cols">
+              <div>
+                <h3><i class="fas fa-shipping-fast"></i>Shipping From</h3>
+                <div class="form">
+                  <div>
+                    <label for="sf-name">Full Name *</label>
+                    <input id="sf-name" name="shippingName" type="text" required />
+                  </div>
+                  <div>
+                    <label for="sf-company">Company Name</label>
+                    <input id="sf-company" name="shippingCompany" type="text" />
+                  </div>
+                  <div>
+                    <label for="sf-address">Street Address *</label>
+                    <input id="sf-address" name="shippingAddress" type="text" required />
+                  </div>
+                  <div class="form__row">
+                    <div>
+                      <label for="sf-city">City *</label>
+                      <input id="sf-city" name="shippingCity" type="text" required />
+                    </div>
+                    <div>
+                      <label for="sf-postal">Postal Code *</label>
+                      <input id="sf-postal" name="shippingPostal" type="text" required />
+                    </div>
+                  </div>
+                  <div class="form__row">
+                    <div>
+                      <label for="sf-state">State/Province *</label>
+                      <input id="sf-state" name="shippingState" type="text" required />
+                    </div>
+                    <div>
+                      <label for="sf-country">Country *</label>
+                      <input id="sf-country" name="shippingCountry" type="text" required />
+                    </div>
+                  </div>
+                  <div>
+                    <label for="sf-phone">Phone Number *</label>
+                    <input id="sf-phone" name="shippingPhone" type="tel" required />
+                  </div>
+                  <div>
+                    <label for="sf-email">Email Address *</label>
+                    <input id="sf-email" name="shippingEmail" type="email" required />
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <h3><i class="fas fa-location-arrow"></i>Shipping To</h3>
+                <div class="form">
+                  <div>
+                    <label for="st-name">Full Name *</label>
+                    <input id="st-name" name="receivingName" type="text" required />
+                  </div>
+                  <div>
+                    <label for="st-company">Company Name</label>
+                    <input id="st-company" name="receivingCompany" type="text" />
+                  </div>
+                  <div>
+                    <label for="st-address">Street Address *</label>
+                    <input id="st-address" name="receivingAddress" type="text" required />
+                  </div>
+                  <div class="form__row">
+                    <div>
+                      <label for="st-city">City *</label>
+                      <input id="st-city" name="receivingCity" type="text" required />
+                    </div>
+                    <div>
+                      <label for="st-postal">Postal Code *</label>
+                      <input id="st-postal" name="receivingPostal" type="text" required />
+                    </div>
+                  </div>
+                  <div class="form__row">
+                    <div>
+                      <label for="st-state">State/Province *</label>
+                      <input id="st-state" name="receivingState" type="text" required />
+                    </div>
+                    <div>
+                      <label for="st-country">Country *</label>
+                      <input id="st-country" name="receivingCountry" type="text" required />
+                    </div>
+                  </div>
+                  <div>
+                    <label for="st-phone">Phone Number *</label>
+                    <input id="st-phone" name="receivingPhone" type="tel" required />
+                  </div>
+                  <div>
+                    <label for="st-email">Email Address *</label>
+                    <input id="st-email" name="receivingEmail" type="email" required />
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="quote-actions is-end">
+              <button type="button" class="btn btn--primary" data-next-step="2">Next Step <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- ÉTAPE 2 : Envoi -->
+          <div class="quote-step-content" data-content-step="2">
+            <h2>Shipment Details</h2>
+
+            <label style="display:block;color:var(--text3);font-weight:700;font-size:14px;margin-bottom:14px">Select Shipping Type</label>
+            <div class="ship-type-grid">
+              <label class="ship-type-option is-selected" id="packageOption">
+                <input type="radio" name="shippingType" value="package" checked />
+                <i class="fas fa-box"></i>
+                <h4>Packages</h4>
+                <p>For smaller shipments</p>
+              </label>
+              <label class="ship-type-option" id="containerOption">
+                <input type="radio" name="shippingType" value="container" />
+                <i class="fas fa-ship"></i>
+                <h4>Containers</h4>
+                <p>For bulk/large shipments</p>
+              </label>
+            </div>
+
+            <div id="packagesSection">
+              <div class="form" style="margin-top:0">
+                <div class="input-narrow">
+                  <label for="numberOfPackages">Number of Packages</label>
+                  <input id="numberOfPackages" name="numberOfPackages" type="number" min="1" max="20" value="1" />
+                  <p class="quote-item__hint">Enter the total number of packages (max 20)</p>
+                </div>
+              </div>
+              <div id="packagesContainer" style="margin-top:24px"></div>
+            </div>
+
+            <div id="containersSection" class="is-hidden-section">
+              <div class="form" style="margin-top:0">
+                <div class="input-narrow">
+                  <label for="numberOfContainers">Number of Containers</label>
+                  <input id="numberOfContainers" name="numberOfContainers" type="number" min="1" max="20" value="1" />
+                  <p class="quote-item__hint">Enter the total number of containers (max 20)</p>
+                </div>
+              </div>
+              <div id="containersContainer" style="margin-top:24px"></div>
+            </div>
+
+            <div class="quote-actions">
+              <button type="button" class="btn btn--ghost" data-prev-step="1"><i class="fas fa-arrow-left"></i>Previous</button>
+              <button type="button" class="btn btn--primary" data-next-step="3">Next Step <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- ÉTAPE 3 : Douane -->
+          <div class="quote-step-content" data-content-step="3">
+            <h2>Customs Clearance Information</h2>
+
+            <div class="form" style="margin-top:0">
+              <div>
+                <label for="productDescription">Product Description *</label>
+                <textarea id="productDescription" name="productDescription" rows="4" placeholder="Provide a detailed description of the items being shipped…"></textarea>
+                <p class="quote-item__hint">Please be as specific as possible for customs purposes</p>
+              </div>
+
+              <div class="form__row">
+                <div class="value-input">
+                  <label for="shipmentValue">Shipment Value *</label>
+                  <span>$</span>
+                  <input id="shipmentValue" name="shipmentValue" type="number" step="0.01" min="0" />
+                </div>
+                <div>
+                  <label for="currency">Currency</label>
+                  <select id="currency" name="currency">
+                    <option value="USD">USD - US Dollar</option>
+                    <option value="CAD">CAD - Canadian Dollar</option>
+                    <option value="EUR">EUR - Euro</option>
+                    <option value="GBP">GBP - British Pound</option>
+                    <option value="AUD">AUD - Australian Dollar</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="hsCode">HS Code (if known)</label>
+                <input id="hsCode" name="hsCode" type="text" placeholder="Optional" />
+                <p class="quote-item__hint">Harmonized System Code for customs classification</p>
+              </div>
+
+              <div>
+                <label for="countryOfOrigin">Country of Origin *</label>
+                <input id="countryOfOrigin" name="countryOfOrigin" type="text" />
+              </div>
+
+              <div>
+                <label for="shipmentPurpose">Purpose of Shipment *</label>
+                <select id="shipmentPurpose" name="shipmentPurpose">
+                  <option value="">Select purpose…</option>
+                  <option value="sale">Commercial Sale</option>
+                  <option value="gift">Gift</option>
+                  <option value="sample">Sample</option>
+                  <option value="return">Return</option>
+                  <option value="repair">Repair</option>
+                  <option value="personal">Personal Use</option>
+                </select>
+              </div>
+
+              <div class="check-row">
+                <input type="checkbox" id="insuranceRequired" name="insuranceRequired" />
+                <label for="insuranceRequired">I require shipping insurance<br /><span style="color:var(--text3);font-weight:400;font-size:12.5px">Protect your shipment against loss or damage</span></label>
+              </div>
+            </div>
+
+            <div class="quote-actions">
+              <button type="button" class="btn btn--ghost" data-prev-step="2"><i class="fas fa-arrow-left"></i>Previous</button>
+              <button type="button" class="btn btn--primary" data-next-step="4">Review Quote <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- ÉTAPE 4 : Revue -->
+          <div class="quote-step-content" data-content-step="4">
+            <h2>Review Your Quote Request</h2>
+
+            <div id="reviewSummary"></div>
+
+            <div class="next-steps">
+              <h3><i class="fas fa-circle-info"></i>What Happens Next?</h3>
+              <ul>
+                <li><i class="fas fa-check"></i><span>Our logistics team will review your quote request</span></li>
+                <li><i class="fas fa-check"></i><span>We will get in touch with you</span></li>
+              </ul>
+            </div>
+
+            <div class="check-row">
+              <input type="checkbox" id="termsAccept" name="termsAccept" />
+              <label for="termsAccept">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+            </div>
+
+            <div class="quote-actions">
+              <button type="button" class="btn btn--ghost" data-prev-step="3"><i class="fas fa-arrow-left"></i>Previous</button>
+              <button type="submit" class="btn btn--primary">Submit Quote Request <i class="fas fa-paper-plane"></i></button>
+            </div>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/images/logo-nav.png" alt="C-Air Global" />
+          <p>A Canadian logistics provider delivering a single, reliable source for all supply chain needs through a trusted global network. By Air. By Sea. By Land.</p>
+        </div>
+        <div>
+          <h4>Quick Access</h4>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <div class="footer__links">
+            <a href="services.html#freight-forward">Freight-Forward Shipping</a>
+            <a href="services.html#customs-clearing">Customs Clearing</a>
+            <a href="services.html#consulting">Strategic Consulting</a>
+            <a href="services.html#additional-services">Additional Services</a>
+          </div>
+        </div>
+        <div>
+          <h4>Get in touch with us</h4>
+          <div class="footer__links">
+            <a href="tel:289-459-1715">289-459-1715</a>
+            <a href="mailto:info@c-airglobal.com">info@c-airglobal.com</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=51+Terecar+Drive+Unit+1+Woodbridge+ON" target="_blank" rel="noopener">51 Terecar Drive, Unit 1<br />Woodbridge, ON</a>
+            <a href="https://www.c-airglobal.com" target="_blank" rel="noopener">www.c-airglobal.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 C-Air Global Inc.</p>
+        <div class="footer__social">
+          <a href="tel:289-459-1715" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          <a href="mailto:info@c-airglobal.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" data-to-top aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+</body>
+</html>

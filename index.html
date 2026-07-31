@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>C-Air Global Inc. — Trusted Partner for Global Logistics Excellence</title>
+  <meta name="description" content="C-Air Global Inc. is a Canadian logistics provider delivering a single, reliable source for all supply chain needs through a trusted global network. By Air. By Sea. By Land." />
+  <script>
+    // Applique le thème sauvegardé avant le premier rendu (évite le flash)
+    try {
+      var t = localStorage.getItem('cairglobal-theme');
+      document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="assets/images/logo-nav.png" alt="C-Air Global" />
+      </a>
+
+      <nav class="nav header__nav">
+        <a href="index.html" class="nav__link is-active">Home</a>
+        <a href="index.html#about" class="nav__link">About Us</a>
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <a href="quote.html" class="nav__cta">Get a Quote</a>
+      </nav>
+
+      <div class="header__mobile-actions">
+        <button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <button class="icon-btn" data-menu-toggle aria-label="Menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About Us</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="quote.html" class="mobile-menu__cta">Get a Quote</a>
+    </div>
+  </header>
+
+  <!-- ============ HERO — VIDÉO SCRUBBÉE AU SCROLL ============ -->
+  <section class="scrolly" data-scrolly>
+    <div class="scrolly__sticky">
+      <video class="scrolly__video" muted playsinline preload="auto"
+             poster="assets/video/poster.jpg" src="assets/video/scroll.mp4"></video>
+      <div class="scrolly__shade"></div>
+
+      <!-- Chapitre 0 : accroche -->
+      <div class="scrolly__stage" data-stage="0" data-from="0" data-to="0.12">
+        <p class="scrolly__kicker">By Air · By Sea · By Land</p>
+        <h1 class="scrolly__title">C-Air Global Inc.<br /><span class="accent">Global Logistics Excellence.</span></h1>
+        <p class="scrolly__sub">Trusted Partner for Global Logistics Excellence. Speed | Reliability | Creativity | Results.</p>
+        <div class="scrolly__ctas">
+          <a href="#services" class="btn btn--primary">Our Services</a>
+          <a href="contact.html" class="btn btn--ghost-light">Get in touch →</a>
+        </div>
+      </div>
+
+      <!-- Chapitre 1 : air -->
+      <div class="scrolly__stage" data-stage="1" data-from="0.15" data-to="0.26">
+        <p class="scrolly__kicker">01 — By Air</p>
+        <h2 class="scrolly__title">Air Freight.<br /><span class="accent">Speed when timing is critical.</span></h2>
+        <p class="scrolly__sub">Import &amp; export shipments worldwide — express, direct, and consolidated services.</p>
+      </div>
+
+      <!-- Chapitre 2 : mer -->
+      <div class="scrolly__stage" data-stage="2" data-from="0.30" data-to="0.45">
+        <p class="scrolly__kicker">02 — By Sea</p>
+        <h2 class="scrolly__title">Sea Freight.<br /><span class="accent">Cost-efficient scale.</span></h2>
+        <p class="scrolly__sub">Real-time shipment tracking &amp; dedicated logistics team.</p>
+      </div>
+
+      <!-- Chapitre 3 : terre / douanes -->
+      <div class="scrolly__stage" data-stage="3" data-from="0.49" data-to="0.66">
+        <p class="scrolly__kicker">03 — By Land</p>
+        <h2 class="scrolly__title">Clearing Borders.<br /><span class="accent">Simplifying Trade.</span></h2>
+        <p class="scrolly__sub">Fast, reliable clearance across Canada &amp; United States.</p>
+      </div>
+
+      <!-- Chapitre 4 : finale -->
+      <div class="scrolly__stage" data-stage="4" data-from="0.72" data-to="1">
+        <p class="scrolly__kicker">C-Air Global Inc.</p>
+        <h2 class="scrolly__title">A trusted<br /><span class="accent">global network.</span></h2>
+        <p class="scrolly__sub">A single, reliable source for all supply chain needs.</p>
+        <div class="scrolly__ctas">
+          <a href="#about" class="btn btn--primary">About Us</a>
+          <a href="contact.html" class="btn btn--ghost-light">Get in touch →</a>
+        </div>
+      </div>
+
+      <!-- Progression -->
+      <div class="scrolly__progress" aria-hidden="true">
+        <span class="scrolly__dot is-active"></span>
+        <span class="scrolly__dot"></span>
+        <span class="scrolly__dot"></span>
+        <span class="scrolly__dot"></span>
+        <span class="scrolly__dot"></span>
+      </div>
+
+      <div class="scrolly__hint" aria-hidden="true">
+        <span>Scroll</span>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <div class="grid-2">
+      <div class="reveal reveal--left">
+        <div class="about__media">
+          <img src="assets/images/boat.jpg" alt="Container ship" />
+          <div class="about__media-shade"></div>
+          <div class="about__media-caption">By Air. By Sea. By Land.</div>
+        </div>
+      </div>
+
+      <div class="reveal reveal--right">
+        <p class="eyebrow">About Us</p>
+        <h2 class="display">A single, reliable source<br />for all supply chain needs.</h2>
+        <p class="lead">C-Air Global Inc. is a Canadian logistics provider delivering a single, reliable source for all supply chain needs through a trusted global network.</p>
+        <p class="lead">Built on experience, flexibility, and reliability, we provide seamless, results driven solutions tailored to your business.</p>
+        <p class="lead">We focus on solutions, not problems, consistently exceeding expectations and driving performance and long term success.</p>
+        <div class="chip-row">
+          <a href="tel:289-459-1715" class="chip"><i class="fas fa-phone"></i>289-459-1715</a>
+          <a href="mailto:info@c-airglobal.com" class="chip"><i class="fas fa-envelope"></i>info@c-airglobal.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" class="section section--alt">
+    <div class="container" style="padding:0">
+      <div class="section__head">
+        <p class="eyebrow">Revolutionary Services</p>
+        <h2 class="display">Cutting-edge solutions<br />designed for the modern world.</h2>
+        <p class="lead" style="margin-top:20px">Experience the future of logistics.</p>
+      </div>
+
+      <div class="cards">
+        <div class="card reveal">
+          <div class="card__media">
+            <img src="assets/images/freight-forward.jpg" alt="Freight-Forward Shipping" />
+            <div class="card__media-shade"></div>
+            <div class="card__icon"><i class="fas fa-plane"></i></div>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Freight-Forward Shipping</h3>
+            <p class="card__desc">Comprehensive, global logistics coordination for your cargo shipments. Below are the key areas we support for air freight shipping.</p>
+            <div class="bullets">
+              <div class="bullet">Exceptional customer support</div>
+              <div class="bullet">Temperature controlled cargo and specialized equipment</div>
+              <div class="bullet">Track &amp; Trace</div>
+            </div>
+            <a href="services.html#freight-forward" class="card__link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div class="card__media">
+            <img src="assets/images/customs-clearing.jpg" alt="Customs Clearing" />
+            <div class="card__media-shade"></div>
+            <div class="card__icon"><i class="fas fa-file-invoice"></i></div>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Customs Clearing</h3>
+            <p class="card__desc">Fast, reliable customs clearance across Canada with electronic pre-clearance for air, ocean, and truck shipments. Comprehensive U.S. clearance at all ports of entry.</p>
+            <div class="bullets">
+              <div class="bullet">Temporary imports</div>
+              <div class="bullet">Refund claims and amends</div>
+              <div class="bullet">CBSA compliance verification audits</div>
+            </div>
+            <a href="services.html#customs-clearing" class="card__link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div class="card__media">
+            <img src="assets/images/consulting-services.jpg" alt="Consulting Services" />
+            <div class="card__media-shade"></div>
+            <div class="card__icon"><i class="fas fa-chart-line"></i></div>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Consulting Services</h3>
+            <p class="card__desc">Expert logistics and customs guidance, covering import and export regulations, tariff classification, valuation, and origin. Supporting agents, partners, and suppliers for seamless operations.</p>
+            <div class="bullets">
+              <div class="bullet">Request for proposals</div>
+              <div class="bullet">Predictive route planning</div>
+              <div class="bullet">Risk assessment tools</div>
+            </div>
+            <a href="services.html#consulting" class="card__link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRACK & TRACE / CUBE NÉON ============ -->
+  <section class="section">
+    <div class="grid-2">
+      <div class="reveal reveal--left">
+        <p class="eyebrow">Why Partner With Us</p>
+        <h2 class="display">Real-time shipment tracking<br />&amp; dedicated logistics team.</h2>
+        <p class="lead" style="max-width:480px">Proven expertise in time-critical deliveries, with optimized routing for cost and efficiency.</p>
+        <a href="contact.html" class="btn btn--primary" style="margin-top:32px">Get in touch <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="crate-wrap">
+        <div class="crate" data-crate>
+          <div class="crate__face crate__face--front">
+            <span class="crate__badge"><img src="assets/images/logo-icon.png" alt="C-Air Global" /></span>
+          </div>
+          <div class="crate__face crate__face--back">
+            <span class="crate__badge"><img src="assets/images/logo-icon.png" alt="C-Air Global" /></span>
+          </div>
+          <div class="crate__face crate__face--left"></div>
+          <div class="crate__face crate__face--right"></div>
+          <div class="crate__face crate__face--top"></div>
+          <div class="crate__face crate__face--bottom"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES TRADITIONNELS & ADDITIONNELS ============ -->
+  <section class="section section--alt">
+    <div class="container" style="padding:0">
+      <div class="section__head">
+        <p class="eyebrow">Traditional Services</p>
+        <h2 class="display">A resilient logistics<br />foundation you can trust.</h2>
+        <p class="lead" style="margin-top:20px">We deliver with certainty, every time. Our Sea Freight provides cost-efficient scale, our Air Freight ensures speed when timing is critical, and our Cargo Insurance safeguards every shipment end to end.</p>
+      </div>
+      <div class="industries">
+        <div class="industry reveal"><div class="industry__icon"><i class="fas fa-ship"></i></div><span>Sea Freight</span></div>
+        <div class="industry reveal"><div class="industry__icon"><i class="fas fa-plane"></i></div><span>Air Freight</span></div>
+        <div class="industry reveal"><div class="industry__icon"><i class="fas fa-shield-alt"></i></div><span>Cargo Insurance</span></div>
+        <div class="industry reveal"><div class="industry__icon"><i class="fas fa-truck"></i></div><span>Ground Transport</span></div>
+        <div class="industry reveal"><div class="industry__icon"><i class="fas fa-warehouse"></i></div><span>Warehousing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta-band">
+    <div class="cta-band__inner">
+      <h2 class="display">Get in touch<br />with us.</h2>
+      <p class="lead">Speed | Reliability | Creativity | Results.</p>
+      <div class="cta-band__actions">
+        <a href="tel:289-459-1715" class="btn btn--primary"><i class="fas fa-phone"></i>289-459-1715</a>
+        <a href="mailto:info@c-airglobal.com" class="btn btn--ghost"><i class="fas fa-envelope"></i>info@c-airglobal.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/images/logo-nav.png" alt="C-Air Global" />
+          <p>A Canadian logistics provider delivering a single, reliable source for all supply chain needs through a trusted global network. By Air. By Sea. By Land.</p>
+        </div>
+        <div>
+          <h4>Quick Access</h4>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <div class="footer__links">
+            <a href="services.html#freight-forward">Freight-Forward Shipping</a>
+            <a href="services.html#customs-clearing">Customs Clearing</a>
+            <a href="services.html#consulting">Strategic Consulting</a>
+            <a href="services.html#additional-services">Additional Services</a>
+          </div>
+        </div>
+        <div>
+          <h4>Get in touch with us</h4>
+          <div class="footer__links">
+            <a href="tel:289-459-1715">289-459-1715</a>
+            <a href="mailto:info@c-airglobal.com">info@c-airglobal.com</a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=51+Terecar+Drive+Unit+1+Woodbridge+ON" target="_blank" rel="noopener">51 Terecar Drive, Unit 1<br />Woodbridge, ON</a>
+            <a href="https://www.c-airglobal.com" target="_blank" rel="noopener">www.c-airglobal.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 C-Air Global Inc.</p>
+        <div class="footer__social">
+          <a href="tel:289-459-1715" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          <a href="mailto:info@c-airglobal.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" data-to-top aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+</body>
+</html>

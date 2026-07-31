@@ -290,9 +290,14 @@ h3.display { font-weight: 800; font-size: 24px; }
 .scrolly__sub {
   color: rgba(255, 255, 255, 0.85);
   font-size: clamp(16px, 1.6vw, 20px);
-  line-height: 1.6;
-  max-width: 620px;
-  margin: 24px 0 0;
+  line-height: 1.75;
+  letter-spacing: 0.015em;
+  /* 640px : la phrase d'accroche tient sur une seule ligne en desktop.
+     Plus étroit, elle se coupait en laissant une bribe orpheline au
+     centre, ce qui donnait l'impression d'un bloc décentré. */
+  max-width: 640px;
+  margin: 30px auto 0;
+  text-wrap: balance;
 }
 
 .scrolly__ctas { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px; justify-content: center; }

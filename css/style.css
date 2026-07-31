@@ -35,7 +35,9 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+/* overflow-x: clip et non hidden — hidden ferait de <html> un conteneur de
+   défilement, ce qui casserait le position: sticky du hero vidéo. */
+html { scroll-behavior: smooth; overflow-x: clip; }
 
 body {
   margin: 0;
@@ -44,6 +46,9 @@ body {
   background: var(--bg);
   color: var(--text);
   transition: background 0.3s ease, color 0.3s ease;
+  /* .reveal--left/right décalent les blocs de ±36px avant leur apparition,
+     ce qui provoquait un scroll horizontal sur mobile. */
+  overflow-x: clip;
 }
 
 ::selection { background: var(--accent); color: #fff; }
@@ -500,14 +505,34 @@ h3.display { font-weight: 800; font-size: 24px; }
 .card__desc { color: var(--text2); font-size: 15px; line-height: 1.7; margin: 0 0 20px; }
 
 .bullets { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
-.bullet { display: flex; align-items: center; gap: 10px; color: var(--text3); font-size: 13.5px; }
+/* align-items: flex-start (et non center) pour que la puce reste sur la première
+   ligne quand le texte passe sur deux lignes ; le margin-top la centre
+   optiquement sur cette première ligne. */
+.bullet { display: flex; align-items: flex-start; gap: 11px; color: var(--text2); font-size: 14.5px; line-height: 1.55; }
 .bullet::before {
   content: "";
   width: 6px; height: 6px;
+  margin-top: 0.52em;
   border-radius: 50%;
   background: var(--accent);
   flex-shrink: 0;
 }
+
+/* Sous-titre de groupe à l'intérieur d'une section (« Key Capabilities »,
+   « Why Partner With Us »…). Auparavant ces libellés utilisaient .lead, un
+   style de paragraphe : ils passaient pour du corps de texte délavé. */
+.subhead {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin: 36px 0 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.subhead:first-of-type { margin-top: 28px; }
 
 .card__link {
   display: inline-flex;
@@ -743,11 +768,24 @@ h3.display { font-weight: 800; font-size: 24px; }
 .media-rounded { border-radius: 24px; overflow: hidden; box-shadow: 0 30px 70px var(--shadow); }
 .media-rounded img { width: 100%; height: 460px; object-fit: cover; display: block; }
 
-.grid-bullets { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-top: 24px; }
-.grid-bullets .bullet { font-size: 14px; }
+/* minmax(280px) plutôt que 200px : au-delà de 2 colonnes, des puces de
+   longueurs très inégales produisent des lignes en dents de scie.
+   align-items: start évite que les items courts s'étirent sur la hauteur
+   d'un voisin à deux lignes. */
+.grid-bullets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  column-gap: 36px;
+  row-gap: 14px;
+  align-items: start;
+  margin-top: 20px;
+}
 
 .trio { max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 48px; }
 .trio p { color: var(--text2); font-size: 15.5px; line-height: 1.75; margin: 16px 0 0; }
+/* Le trio « Traditional Services » suit un en-tête centré : items centrés
+   aussi, sinon des descriptions d'une seule ligne flottent à gauche. */
+.trio--center { text-align: center; }
 
 .process { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-top: 56px; }
 .process__step { text-align: center; }

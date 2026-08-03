@@ -657,6 +657,11 @@ h3.display { font-weight: 800; font-size: 24px; }
   grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 20px;
 }
+.industries--traditional {
+  max-width: 900px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
 .industry {
   background: var(--bg);
   border: 1px solid var(--line);
@@ -809,11 +814,16 @@ h3.display { font-weight: 800; font-size: 24px; }
 .process__step p { color: var(--text3); font-size: 14px; line-height: 1.6; margin: 0; }
 
 .minicards { max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
+.minicards--additional {
+  max-width: 880px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
 .minicard {
   background: var(--bg2);
   border: 1px solid var(--line);
   border-radius: 20px;
-  padding: 32px;
+  padding: 36px 32px;
   text-align: center;
   transition: border-color 0.3s ease, transform 0.3s ease;
 }
@@ -830,10 +840,17 @@ h3.display { font-weight: 800; font-size: 24px; }
   font-size: 22px;
 }
 .minicard h3 { color: var(--text); font-weight: 800; font-size: 17px; margin: 0 0 10px; }
-.minicard p { color: var(--text2); font-size: 14px; line-height: 1.6; margin: 0 0 16px; }
+.minicard p { color: var(--text2); font-size: 14px; line-height: 1.6; margin: 0; }
 .minicard__checks { display: flex; flex-direction: column; gap: 8px; }
 .minicard__checks span { color: var(--text3); font-size: 12.5px; }
 .minicard__checks i { color: var(--accent); margin-right: 6px; }
+
+@media (max-width: 640px) {
+  .industries--traditional,
+  .minicards--additional { grid-template-columns: 1fr; }
+  .industry,
+  .minicard { padding: 28px 22px; }
+}
 
 /* Cartes cliquables (aperçu services) */
 .overview-card {
